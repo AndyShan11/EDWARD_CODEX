@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "anthony-edwards-ant-05",
+  "name": "Anthony Edwards · ANT 05",
+  "hero": "hero.jpg",
+  "court": "court-real.jpg",
+  "logo": "logo-retro-1997.png",
+  "fonts": {
+    "body": "fonts/SmileySans-Oblique.woff2",
+    "script": "fonts/Still-Time.otf"
+  },
+  "colors": {
+    "accent": "#C7A468",
+    "secondary": "#7897AD",
+    "surface": "#071522",
+    "text": "#F0F4F7"
+  },
+  "copy": {
+    "brand": "ANT // 05",
+    "headline": "BELIEVE THAT."
+  }
+}
